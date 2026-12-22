@@ -1,0 +1,5 @@
+Choose files and check each proposed name. Insert {name} for the original name without the extension and {n} for a sequence number. For example, Trip-{n}-{name} adds a prefix and numbering. Leading dots on hidden files are part of the name. Drag rows or use arrows to reorder.
+
+Desktop: choose regular files with the file picker. Review the proposed changes and confirm to rename the originals. Keep a backup. Close other programs editing this folder during the rename. Undo reverses the last completed batch while the app is open. Names already present in the folder, including case-only changes, are blocked. If a move fails, the app attempts to reverse changes and reports any paths to check.
+
+Browser: choose or drop files to download a ZIP of renamed copies. Up to 500 files and 250 MB total. Original files stay in place.

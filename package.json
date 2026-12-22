@@ -1,0 +1,27 @@
+{
+  "name": "batchname",
+  "version": "1.0.0",
+  "description": "Rename files in batches with a preview, numbering and collision checks.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [],
+  "author": "byteGeekery",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@neutralinojs/lib": "6.11.0",
+    "@neutralinojs/neu": "11.8.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4"
+  },
+  "app": {
+    "id": "BatchName",
+    "name": "Batch Name",
+    "color": "#255f82",
+    "bright": "#a0d9fc",
+    "tint": "#e4f0fa",
+    "description": "Rename files in batches with a preview, numbering and collision checks."
+  },
+  "private": true
+}

@@ -1,0 +1,23 @@
+<section>
+<div class="bar"><h2>Files <span class="badge" id="qty">0</span></h2><div class="actions" id="actions" hidden><button id="clear" class="flat">Clear all</button><button id="add"><i data-i="plus"></i>Add files</button></div></div>
+<div id="empty"><img src="ARTDATA" alt=""><h2 id="headline">Drop files here</h2><p id="subtitle">Preview every name before you rename.</p><button id="browse" class="primary"><i data-i="folder"></i>Choose files</button><small id="limit">Up to 500 files · 250 MB total</small></div>
+<input id="files" type="file" hidden multiple>
+<div class="panel list" id="list" hidden></div><p id="summary" role="status"></p>
+<div id="report" role="status"></div>
+<div id="drop" hidden>Drop files to add them</div>
+</section>
+<aside>
+<div class="bar"><h2>Naming rules</h2><button class="icon" id="reset" title="Reset naming rules"><i data-i="reset"></i></button></div>
+<div class="part">
+<label>File name pattern<input type="text" id="pattern" value="Photo-{n}" maxlength="170" autocomplete="off"></label>
+<div class="actions"><button id="original">{name}</button><button id="num">{n}</button><small>Insert a field</small></div>
+<div class="duo"><label>Start at<input id="start" type="number" min="0" max="99999999" value="1"></label><label>Digits<select id="digits"><option value="1">1</option><option value="2">01</option><option value="3" selected>001</option><option value="4">0001</option><option value="5">00001</option></select></label></div>
+<label>Letter case<select id="letter"><option value="keep">Keep original case</option><option value="lower">lowercase</option><option value="upper">UPPERCASE</option></select></label>
+</div>
+<div class="part">
+<div class="example"><small id="source">Example · IMG_7294.jpg</small><b id="sample"></b></div>
+<p class="hint">File extensions stay unchanged. Drag rows or use the arrows to change the order.</p>
+</div>
+<div class="part"><button id="save" class="primary"></button><button id="undo" hidden>Undo last rename</button><small id="destination" class="center"></small></div>
+</aside>
+<dialog id="confirm"><h2>Rename original files?</h2><p id="question"></p><p>Check your preview and keep a backup. Avoid editing this folder in other apps until the rename finishes.</p><div class="row"><button id="cancel">Cancel</button><button class="primary" id="apply">Rename files</button></div></dialog>
